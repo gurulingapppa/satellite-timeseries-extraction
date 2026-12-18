@@ -1,0 +1,40 @@
+{
+ "machine": "arm64 / 11 cores / 18 GB",
+ "python": "3.11.15",
+ "end_to_end": {
+  "farms": 200,
+  "months": 12,
+  "indices": [
+   "NDVI",
+   "BSI",
+   "VH",
+   "VV",
+   "RVI"
+  ],
+  "area_km2": 3.77,
+  "s2_scenes": 42,
+  "s1_scenes": 131,
+  "chunks": 1,
+  "seconds": 1437.9,
+  "farms_per_min": 8.3,
+  "farm_months_per_s": 1.7,
+  "peak_rss_mb": 649,
+  "raw_gap_fraction": {
+   "NDVI": 0.0,
+   "BSI": 0.0,
+   "VH": 0.0,
+   "VV": 0.0,
+   "RVI": 0.0
+  }
+ },
+ "compute_only": {
+  "farms": 100000,
+  "months": 12,
+  "raster_px": "4000x4000",
+  "rasterise_s": 9.68,
+  "zonal_s": 0.37,
+  "gapfill_s": 0.82,
+  "farms_per_min": 551845
+ },
+ "process_max_rss_mb": 2493
+}
